@@ -235,7 +235,6 @@ void FUN_140b4bce0(uint32_t value, void* key, void* srcA, void* srcB) {
 // @f4 0x140b4beb0
 #pragma push_macro("SF_INLINE")
 namespace f4m_140b4beb0 {
-// The game's heap.  src: PC_PDB_2019 (class name)
 // Scaleform's own inline marker (Kernel/SF_Types.h: __forceinline under MSVC).  src: modding community (Scaleform SDK)
 #define SF_INLINE __forceinline
 

@@ -4,7 +4,7 @@
 
 extern __declspec(thread) uint32_t DAT_146a8c9c0;
 
-// The engine heap.  src: modding community (MemoryManager)
+// The engine heap.
 extern MemoryManager DAT_1438cc980;
 extern int32_t DAT_1438cce00;
 void FUN_141b0f450(MemoryManager* manager, int32_t* state);

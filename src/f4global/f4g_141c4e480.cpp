@@ -1,7 +1,7 @@
 #include "f4_common.h"
 #include "MemoryManager.h"
 // solved-twin starting_draft (f4decomp maintainers), ported by TW-twin-1 (kylechoidev)
-// The engine's heap.  src: modding community (MemoryManager)
+// The engine's heap.
 extern MemoryManager DAT_1438cc980;
 extern uint32_t DAT_1438cce00;
 void FUN_141b0f450(MemoryManager* manager, uint32_t* state);

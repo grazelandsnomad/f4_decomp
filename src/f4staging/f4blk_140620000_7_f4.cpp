@@ -22,7 +22,6 @@ struct Unknown1406273e0Functor {
 // The empty string.
 extern const char DAT_142c4bb83[];
 
-// The engine heap.  src: f4decomp_symbols.json (MemoryManager::AutoScrapBuffer members)
 // The engine's pooled string handle.  src: f4decomp_symbols.json (BSFixedStringCS members)
 class BSFixedStringCS {
 public:

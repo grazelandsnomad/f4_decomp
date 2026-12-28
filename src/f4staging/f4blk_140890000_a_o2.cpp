@@ -647,7 +647,7 @@ Cursor* FUN_14089ad40(Buffer* buffer, Cursor* out)
 
 // @f4 0x14089ad90
 namespace f4m_14089ad90 {
-// The engine's heap.  src: reasoned name
+// The engine's heap.
 extern MemoryManager DAT_1438cc980;
 extern int32_t DAT_1438cce00;
 void FUN_141b0f450(MemoryManager* manager, int32_t* state);

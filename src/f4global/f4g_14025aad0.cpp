@@ -6,7 +6,6 @@
 extern char DAT_1438cc980[];          // MemoryManager cbuffer
 extern unsigned int DAT_1438cce00;    // MemoryManager uiinitFence
 
-// src: PC_PDB_2019 (member names)
 // The engine routes global new/delete to its MemoryManager in this unit.
 inline void* operator new(size_t stSize) { return MemoryManager::Instance().Allocate(stSize, 0, false); }
 inline void operator delete(void* pvMem) { MemoryManager::Instance().Deallocate(pvMem, false); }

@@ -429,7 +429,7 @@ void FUN_141b6d090(LockBase* lock) throw();
 void FUN_141c9fe60(HandleArray* array, bool freeMemory) throw();
 void FUN_141b10fc0(ArrayBase* base) throw();
 
-// The engine's heap.  src: reasoned name
+// The engine's heap.
 extern MemoryManager DAT_1438cc980;
 extern int32_t DAT_1438cce00;
 void FUN_141b0f450(MemoryManager* manager, int32_t* state) throw();
