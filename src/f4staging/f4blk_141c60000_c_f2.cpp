@@ -60,7 +60,6 @@ struct NiRTTI
     const NiRTTI *m_pkBaseRTTI;
 };
 
-// src: PC_PDB_2019 NiObject
 // src: PC_PDB_2019 NiPoint3
 class NiPoint3
 {

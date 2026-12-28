@@ -55,7 +55,6 @@ namespace f4m_140c812d0 {
 
 
 // Private stand-ins until include/ has the types.
-// src: RTTI (NiObject)
 // src: RTTI (ShaderReferenceEffect; bases ReferenceEffect, BSTempEffect)
 class ShaderReferenceEffect : public NiObject
 {

@@ -324,7 +324,6 @@ class bhkNPCollisionObject;
 class bhkNiCollisionObject;
 class bhkRigidBody;
 
-// src: PDB 1.10.155 (class, base and virtual slots 2 to 39)
 // src: PDB 1.10.155 (class, base, enumeration CopyType, the size 0x28)
 class NiObjectNET : public NiObject
 {

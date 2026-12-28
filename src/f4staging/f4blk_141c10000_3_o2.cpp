@@ -145,7 +145,6 @@ public:
     T* m_pObject;
 };
 
-// src: PC_PDB_2019 (class name)
 // src: PC_PDB_2019 (class layout)
 class NiControllerSequence : public NiObject {
 public:

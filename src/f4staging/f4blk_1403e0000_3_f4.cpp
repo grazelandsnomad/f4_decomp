@@ -354,7 +354,6 @@ private:
     T* m_pObject;
 };
 
-// The unused virtual slots preserve the inherited positions of the calls below.
 class NiObjectNET : public NiObject {
 public:
     NiExtraData* GetExtraData(const BSFixedString& name) const;

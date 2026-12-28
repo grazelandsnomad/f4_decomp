@@ -404,7 +404,6 @@ public:
     void FUN_141d6d8f0();
 };
 
-// src: RTTI and modding community
 // src: modding community
 class NiObjectNET : public NiObject
 {

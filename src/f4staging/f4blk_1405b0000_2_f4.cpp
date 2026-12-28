@@ -292,7 +292,6 @@ public:
     float m_fScale;
 };
 
-// src: PDB 1.10.155 (base over the shared NiRefObject, virtual slots 2 to 39)
 // src: PDB 1.10.155 (base, the destructor, members; the size, 0x28)
 class NiObjectNET : public NiObject
 {

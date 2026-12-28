@@ -589,7 +589,6 @@ namespace BSResource
     };
 }
 
-// src: RTTI
 // src: RTTI; field offsets from public modding-community layouts, field names reasoned
 class NiTexture : public NiObject
 {

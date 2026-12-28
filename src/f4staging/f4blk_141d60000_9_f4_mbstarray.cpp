@@ -83,7 +83,6 @@ public:
     T* m_pObject;
 };
 
-// src: PDB 1.10.155 (base); its virtual slots by their offset
 // src: PDB 1.10.155 (base; the size, 0x28)
 class NiObjectNET : public NiObject
 {

@@ -16,7 +16,6 @@ public:
     const char* data;
 };
 
-// src: RTTI and modding community, reference-counted object base.
 // src: modding community, interpolation time cached by the base class.
 struct NiInterpolator : NiObject
 {

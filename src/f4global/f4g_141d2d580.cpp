@@ -64,7 +64,6 @@ namespace BSSkin
     class Instance;
 }
 
-// src: PDB 1.10.155 (base, the destructor, the constructors, the copy assignment, virtual slots 2 to 39 (overload groups in descending slot order), static members, the size, 0x10)
 // src: PDB 1.10.155 (the scoped read-lock guard: takes the read lock, releases it at scope exit)
 class BSAutoReadLock
 {

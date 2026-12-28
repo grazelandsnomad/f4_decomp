@@ -421,7 +421,6 @@ public:
 };
 
 // src: PC_PDB_2019 (class name)
-// src: PC_PDB_2019 (class name)
 class NiExtraData : public NiObject {
 public:
     // src: PC_PDB_2019 0x141b96400
@@ -491,7 +490,6 @@ struct MemoryContextScope {
     uint32_t saved;
 };
 
-// The base of Gamebryo's streamable objects: a vtable and a reference count.  src: RTTI
 // src: RTTI
 class NiExtraData : public NiObject {
 public:

@@ -509,7 +509,6 @@ void ExtraDataList::SetEditorLocation(BGSLocation* apLoc)
 // @f4 0x140090920
 namespace f4m_140090920 {
 // src: PDB 1.10.155 (base)
-// src: PDB 1.10.155 (base)
 class BSMultiBound : public NiObject
 {
 };
@@ -841,7 +840,6 @@ void ExtraDataList::SetOcclusionShape(BSOcclusionShape* apPlane)
 
 // @f4 0x140090c80
 namespace f4m_140090c80 {
-// src: PDB 1.10.155 (base)
 // src: PDB 1.10.155 (base)
 class BSOcclusionShape : public NiObject
 {

@@ -543,7 +543,6 @@ public:
     }
 };
 
-// src: PDB 1.10.155 (base over the shared NiRefObject; the size, 0x10)
 // src: PDB 1.10.155 (base; the size, 0x28)
 class NiObjectNET : public NiObject
 {

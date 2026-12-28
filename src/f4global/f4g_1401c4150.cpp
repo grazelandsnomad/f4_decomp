@@ -236,7 +236,6 @@ class BGSTextureSet;
 class BGSObjectInstanceExtra;
 struct NamedEntry;
 
-// src: PDB 1.10.155 (base; the size, 0x10)
 // src: PDB 1.10.155 (base and its member; the size, 0x18)
 class NiExtraData : public NiObject
 {

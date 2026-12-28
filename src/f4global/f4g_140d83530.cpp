@@ -521,7 +521,6 @@ public:
     float m_fScale;
 };
 
-// src: PDB 1.10.155 (base, virtual slots 0 and 1 are the kit NiRefObject's, the size, 0x10)
 // src: PDB 1.10.155 (base, member m_pkParent at 0x28, the size, 0x28)
 class NiObjectNET : public NiObject
 {

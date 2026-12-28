@@ -103,7 +103,6 @@ class bhkNPCollisionObject;
 class NiCloningProcess;
 class NiStream;
 
-// Gamebryo's base object: its virtual slots 00-1F after CommonLibF4 NiObject.h and NiRefObject.h.
 // src: RTTI (NiBSplineInterpolator)
 class NiBSplineInterpolator : public NiObject
 {

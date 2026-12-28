@@ -384,7 +384,6 @@ class bhkNPCollisionObject;
 class NiCloningProcess;
 class NiStream;
 
-// Gamebryo's base object: its virtual slots 00-1F after CommonLibF4 NiObject.h and NiRefObject.h.
 // src: RTTI (NiNode)
 class NiNode : public NiObject
 {
@@ -1044,7 +1043,6 @@ class NiStream;
 class NiObjectGroup;
 class NiControllerManager;
 
-// Gamebryo's base object: its virtual slots 00-27 after CommonLibF4 NiObject.h and NiRefObject.h.
 class NiUpdateData
 {
 public:
@@ -1220,7 +1218,6 @@ class NiStream;
 class NiObjectGroup;
 class NiControllerManager;
 
-// Gamebryo's base object: its virtual slots 00-27 after CommonLibF4 NiObject.h and NiRefObject.h.
 class NiUpdateData
 {
 public:
@@ -1415,7 +1412,6 @@ class NiStream;
 class NiObjectGroup;
 class NiControllerManager;
 
-// Gamebryo's base object: its virtual slots 00-27 after CommonLibF4 NiObject.h and NiRefObject.h.
 class NiUpdateData
 {
 public:

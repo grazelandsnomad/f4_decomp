@@ -201,7 +201,6 @@ public:
     unsigned char unknown6d0[0x730 - 0x6d0];
 };
 
-// src: PDB 1.10.155 (class NiObject, its base NiRefObject and the size)
 // src: PDB 1.10.155 (class NiCollisionObject, its base, m_pkSceneObject and GetSceneGraphObject)
 class NiCollisionObject : public NiObject
 {

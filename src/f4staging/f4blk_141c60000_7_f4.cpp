@@ -199,7 +199,6 @@ struct MemoryContextScope {
     uint32_t saved;
 };
 
-// The base of Gamebryo's streamable objects: a vtable and a reference count.  src: RTTI
 // src: RTTI
 class NiTimeController : public NiObject {
 public:

@@ -314,7 +314,6 @@ private:
 };
 
 // src: PC_PDB_2019
-// src: PC_PDB_2019
 class NiTexture : public NiObject
 {
 public:

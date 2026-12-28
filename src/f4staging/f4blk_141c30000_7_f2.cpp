@@ -38,7 +38,6 @@ class bhkNPCollisionObject;
 class NiCloningProcess;
 class NiStream;
 
-// Gamebryo's base object: its virtual slots 00-1F after CommonLibF4 NiObject.h and NiRefObject.h.
 // src: RTTI (NiBSplineFloatInterpolator)
 class NiBSplineFloatInterpolator : public NiObject
 {
@@ -135,7 +134,6 @@ class bhkNPCollisionObject;
 class NiCloningProcess;
 class NiStream;
 
-// Gamebryo's base object: its virtual slots 00-1F after CommonLibF4 NiObject.h and NiRefObject.h.
 // src: RTTI (NiBSplinePoint3Interpolator)
 class NiBSplinePoint3Interpolator : public NiObject
 {
@@ -271,7 +269,6 @@ class bhkNPCollisionObject;
 class NiCloningProcess;
 class NiStream;
 
-// Gamebryo's base object: its virtual slots 00-1F after CommonLibF4 NiObject.h and NiRefObject.h.
 // src: RTTI (NiBSplineTransformInterpolator)
 class NiBSplineTransformInterpolator : public NiObject
 {

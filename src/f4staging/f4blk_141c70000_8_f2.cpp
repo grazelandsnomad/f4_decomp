@@ -163,7 +163,6 @@ struct NiRTTI
     const NiRTTI *m_pkBaseRTTI;
 };
 
-// src: PC_PDB_2019 NiObject
 class NiColorA;
 class IRendererResourceManager;
 namespace BSRandom

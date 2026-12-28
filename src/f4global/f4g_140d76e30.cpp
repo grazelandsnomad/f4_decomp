@@ -939,7 +939,6 @@ class NiNode;
 class hknpBSWorld;
 class hclBSWorld;
 
-// stand-in: the scene graph base object, its node test in slot 4
 class NiObjectNET : public NiObject
 {
 public:

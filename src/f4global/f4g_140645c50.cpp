@@ -96,8 +96,6 @@ public:
     T* m_pObject;   // 00
 };
 
-// src: PDB 1.10.155 (base, the constructors, the destructor, virtual slots 2 to 39 (overload groups in descending
-// slot order), the parameters of the used members, the static member, the size, 0x10)
 // src: PDB 1.10.155 (base, the destructor, the constructor, the static member ms_RTTI, the size, 0x28, gaps named by
 // their offset)
 class NiObjectNET : public NiObject

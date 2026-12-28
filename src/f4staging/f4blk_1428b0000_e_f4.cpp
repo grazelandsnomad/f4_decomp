@@ -46,7 +46,6 @@ struct MemoryContextScope {
     uint32_t saved;
 };
 
-// The base of Gamebryo's streamable objects.  src: RTTI
 // src: RTTI
 class BSOrderedNode : public NiObject {
 public:

@@ -143,7 +143,6 @@ enum ForEachResult
 }
 
 // src: RTTI
-// src: RTTI
 class NiAVObject : public NiObject {};
 // src: RTTI
 class NiNode : public NiAVObject {};

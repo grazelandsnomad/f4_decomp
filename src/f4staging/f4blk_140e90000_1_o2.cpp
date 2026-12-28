@@ -245,7 +245,6 @@ namespace f4m_140e91340 {
 class NiCloningProcess;
 class NiObjectNET;
 
-// src: PC_PDB_2019 (NiObject, 16 bytes)
 // src: PC_PDB_2019 (NiTimeController, 0x48 bytes: its flags at 0x10)
 class NiTimeController : public NiObject
 {

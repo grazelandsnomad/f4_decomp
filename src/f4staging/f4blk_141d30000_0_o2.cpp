@@ -231,7 +231,6 @@ public:
     };
 };
 
-// src: PC_PDB_2019
 namespace BSSkin
 {
     // One bone's bounding sphere and world transform, 0x50 bytes.

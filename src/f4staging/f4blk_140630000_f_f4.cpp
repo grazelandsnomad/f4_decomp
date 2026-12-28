@@ -28,7 +28,6 @@ private:
     T* m_pObject;
 };
 
-// src: RTTI
 // src: modding community
 class NiCollisionObject : public NiObject
 {

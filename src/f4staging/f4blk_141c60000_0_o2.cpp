@@ -575,7 +575,6 @@ class bhkNPCollisionObject;
 class NiCloningProcess;
 class NiStream;
 
-// Gamebryo's base object: its virtual slots 00-1F after CommonLibF4 NiObject.h and NiRefObject.h.
 // Gamebryo's binary stream (layout after CommonLibF4 NiBinaryStream.h).
 class NiBinaryStream
 {
@@ -649,7 +648,6 @@ void BSPSysHavokUpdateModifier::FUN_141c60720(NiStream& stream)
 
 // @f4 0x141c60760
 namespace f4m_141c60760 {
-// Reference-counted root of the scene-graph objects; only its vtable and the reference count are needed here.
 // Base of every particle modifier: name, order, flags and the object it acts on.
 class NiPSysModifier : public NiObject
 {

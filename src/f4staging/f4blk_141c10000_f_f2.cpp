@@ -240,7 +240,6 @@ private:
     T* m_pObject;
 };
 
-// src: PDB 1.10.155 (base)
 // src: PDB 1.10.155 (member, KeyType)
 class NiAnimationKey
 {

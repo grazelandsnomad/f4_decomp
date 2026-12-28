@@ -160,7 +160,6 @@ public:
 
 // ---- scene graph ----
 class BSTriShape;
-// NiObject's virtual slots 2 to 9 are not used here; IsTriShape is slot 10 (+0x50).
 class NiAVObject : public NiObject {
 public:
     unsigned char pad_0010[0x20];

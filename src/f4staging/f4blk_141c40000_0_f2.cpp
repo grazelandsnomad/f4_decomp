@@ -13,9 +13,6 @@ namespace f4m_141c408d0 {
 // distances derived from the path have to be identical.
 
 
-// Base class of every game object: a vtable pointer and a reference count. The engine's
-// object base declares thirty virtual functions ahead of IsEqual, so IsEqual sits in
-// slot 31 (vtable offset 0xf8).
 // Base class of the animation controllers: object identity plus the controller state
 // (target, blend state, phase and frequency).
 class NiTimeController : public NiObject

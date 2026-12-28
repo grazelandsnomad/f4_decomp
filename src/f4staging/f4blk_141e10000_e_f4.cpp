@@ -54,7 +54,6 @@ private:
 };
 
 // src: PC_PDB_2019
-// src: PC_PDB_2019
 class bhkCharacterRigidBody : public NiObject
 {
 public:

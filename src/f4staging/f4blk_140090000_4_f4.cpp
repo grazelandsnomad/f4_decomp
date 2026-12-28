@@ -488,7 +488,6 @@ void ExtraDataList::FUN_140094cc0(NiRefObject* object)
 // @f4 0x140094dc0
 namespace f4m_140094dc0 {
 // src: PDB 1.10.155 (base)
-// src: PDB 1.10.155 (base)
 class NiObjectNET : public NiObject
 {
 };
@@ -651,7 +650,6 @@ void ExtraDataList::FUN_140094e80(bhkWorld* apWorld)
 
 // @f4 0x140094f80
 namespace f4m_140094f80 {
-// src: PDB 1.10.155 (base)
 // src: PDB 1.10.155 (base)
 class bhkWorld : public NiObject
 {

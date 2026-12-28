@@ -10,7 +10,6 @@
 // @f4 0x140095130
 namespace f4m_140095130 {
 // src: PDB 1.10.155 (base)
-// src: PDB 1.10.155 (base)
 class bhkWorld : public NiObject
 {
 };

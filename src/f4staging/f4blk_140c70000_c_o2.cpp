@@ -73,7 +73,6 @@ typedef BSPointerHandle<TESObjectREFR> ObjectRefHandle;
 
 extern ObjectRefHandle DAT_1438cce04;   // the null handle
 
-// src: RTTI (NiObject)
 // src: RTTI (ReferenceEffect; base BSTempEffect)
 class ReferenceEffect : public NiObject
 {

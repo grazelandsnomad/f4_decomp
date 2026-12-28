@@ -50,7 +50,6 @@ public:
     void* pData;
 };
 
-// The root of the scene-graph classes.  src: RTTI (NiObject); virtual function names: modding community
 // src: PC_PDB_2019 (NiUpdateData)
 class NiUpdateData {
 public:

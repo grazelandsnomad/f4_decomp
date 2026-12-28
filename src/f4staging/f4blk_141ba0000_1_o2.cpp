@@ -762,7 +762,6 @@ public:
     virtual void DeleteThis();
 };
 
-// NiObject: empty extension of NiRefObject
 // NiObjectNET: adds name and controllers
 class NiObjectNET : public NiObject {
 public:

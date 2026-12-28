@@ -47,7 +47,6 @@ class bhkRigidBody;
 class bhkLimitedHingeConstraint;
 class bhkNPCollisionObject;
 
-// src: PDB 1.10.155 (virtual slots 0 to 39, the reference count)
 // src: PDB 1.10.155 (members, Distance)
 class NiPlane
 {

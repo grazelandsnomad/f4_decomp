@@ -1103,7 +1103,6 @@ class NiTexture;
 class BSShaderData;
 class BSShaderProperty;
 
-// src: PDB 1.10.155 (virtual slots 2 to 39)
 // src: PDB 1.10.155 (enumerators)
 class BSShaderProperty
 {

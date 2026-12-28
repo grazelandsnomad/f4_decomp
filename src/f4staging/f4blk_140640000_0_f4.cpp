@@ -661,7 +661,6 @@ public:
     Unknown140640f80Array<void*> DeferredCommandsA;
 };
 
-// The base of every reference-counted scene object.  src: PC_PDB_2019 NiObject (NiRefObject)
 // src: PC_PDB_2019 bhkTrapListener
 class bhkTrapListener {
 public:

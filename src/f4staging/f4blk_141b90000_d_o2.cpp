@@ -501,7 +501,6 @@ public:
     T* pObject;
 };
 
-// src: PC_PDB_2019 (NiObject, reduced)
 // src: PC_PDB_2019 (BSGeometrySegmentData)
 class BSGeometrySegmentData : public NiObject
 {

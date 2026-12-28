@@ -343,7 +343,6 @@ namespace f4m_141bd0420 {
 
 
 // Private stand-ins until include/ has the types.
-// src: RTTI (NiObject)
 // src: RTTI (NiExtraData); name after CommonLibF4 NiExtraData.h
 class NiExtraData : public NiObject
 {

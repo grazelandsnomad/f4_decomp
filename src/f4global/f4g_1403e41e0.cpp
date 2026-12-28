@@ -501,8 +501,6 @@ enum ForEachResult
 };
 }
 
-// src: PDB 1.10.155 (base over the shared NiRefObject, virtual slots 2 to 39 with their parameters; the IsNode
-// overload pair in descending slot order)
 // src: PDB 1.10.155 (base, the size, 0x28)
 class NiObjectNET : public NiObject
 {

@@ -46,7 +46,6 @@ class BSMultiBoundNode;
 class BSGeometry;
 class NiUpdateData;
 
-// src: PDB 1.10.155 (primary vtable slots 2 to 39; the slots this function does not call are named by their offset)
 class NiAVObject : public NiObject
 {
 };

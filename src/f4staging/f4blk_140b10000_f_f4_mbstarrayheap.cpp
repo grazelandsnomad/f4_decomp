@@ -16,7 +16,6 @@ namespace f4m_140b1f640 {
 // src: PDB 1.10.155 (class, struct, member and method names and the layouts of the stand-in types; untouched ranges are gaps
 // named by their offset)
 
-// src: PDB 1.10.155 (base; the size, 0x10)
 // src: PDB 1.10.155 (base; the size, 0x28)
 class NiObjectNET : public NiObject
 {

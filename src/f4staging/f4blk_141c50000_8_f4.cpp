@@ -35,7 +35,6 @@ public:
     T* m_pObject;
 };
 
-// src: RTTI (NiObject)
 class NiGeometry : public NiObject {
 };
 class BSTriShape : public NiObject {
@@ -191,7 +190,6 @@ struct MemoryContextScope {
     uint32_t saved;
 };
 
-// The base of Gamebryo's streamable objects.  src: RTTI
 // src: RTTI
 class NiPSysMeshEmitter : public NiObject {
 public:

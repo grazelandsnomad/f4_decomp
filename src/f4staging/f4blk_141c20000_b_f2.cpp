@@ -23,8 +23,6 @@ private:
     T* m_pObject;
 };
 
-// src: PDB 1.10.155 (the destructor and slot 31, IsEqual, with its parameter); the slots this function does not call
-// are named by their vtable offsets
 // src: PDB 1.10.155 (base)
 class NiInterpolator : public NiObject
 {

@@ -115,7 +115,6 @@ public:
     BSStringPool::Entry* pData;   // 0x0
 };
 
-// src: PC_PDB_2019 NiObject (base NiRefObject, 0x10 bytes)
 namespace BSGraphics { class Texture; }
 
 // src: PC_PDB_2019 NiTexture (size 0x48)

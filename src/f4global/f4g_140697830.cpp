@@ -46,7 +46,6 @@ public:
     T* m_pObject;
 };
 
-// src: PC_PDB_2019 NiObject
 // src: PC_PDB_2019 NiObjectNET
 class NiObjectNET : public NiObject
 {

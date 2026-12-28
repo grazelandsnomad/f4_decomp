@@ -135,7 +135,6 @@ bool BSPointerHandleManagerInterface<T, Manager>::GetSmartPointer(const BSPointe
 class NiObjectNET;
 class NiUpdateData;
 
-// The base of every Gamebryo object.  src: PC_PDB_2019 NiObject (via NiRefObject)
 // An object that animates its target over time.  src: PC_PDB_2019 NiTimeController
 class NiTimeController : public NiObject {
 public:

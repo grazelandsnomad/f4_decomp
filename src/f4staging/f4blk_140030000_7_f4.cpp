@@ -176,7 +176,6 @@ bool BSPointerHandleManagerInterface<T, Manager>::GetSmartPointer(const BSPointe
     return spSmartPointerOut.m_pObject != nullptr;
 }
 
-// src: PC_PDB_2019 NiObject
 // Named data attached to an Ni object.  src: PC_PDB_2019 NiExtraData
 class NiExtraData : public NiObject {
 public:

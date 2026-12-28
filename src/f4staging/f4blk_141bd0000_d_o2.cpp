@@ -244,9 +244,6 @@ public:
     unsigned short m_usGrowBy;
 };
 
-// Virtual order from the game's NiObject vftable: GetRTTI at slot 2, the
-// IsNode overload group at slots 3-4 (const first in the table).
-// src: PC_PDB_2019 NiObject::IsNode 0x140037620 (returns 0) and NiNode::IsNode 0x14018b390 (returns this)
 class NiObjectNET : public NiObject
 {
 public:

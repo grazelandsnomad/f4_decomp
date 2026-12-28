@@ -62,7 +62,6 @@ private:
     MEM_CONTEXT iOldMemContext;
 };
 
-// src: PDB 1.10.155 (the virtual destructor)
 // src: PDB 1.10.155 (base, the protected constructor)
 class NiInterpController : public NiObject
 {

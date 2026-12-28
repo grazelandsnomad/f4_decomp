@@ -797,7 +797,6 @@ namespace f4m_141bb79d0 {
 
 
 // Private stand-ins until include/ has the types.
-// Gamebryo's base object (only its size matters here).
 // Gamebryo's binary stream (layout after CommonLibF4 NiBinaryStream.h).
 class NiBinaryStream
 {
@@ -901,7 +900,6 @@ namespace f4m_141bb7a40 {
 
 
 // Private stand-ins until include/ has the types.
-// Gamebryo's base object (only its size matters here).
 // Gamebryo's binary stream (layout after CommonLibF4 NiBinaryStream.h).
 class NiBinaryStream
 {
@@ -983,7 +981,6 @@ namespace f4m_141bb7a90 {
 
 
 // Private stand-ins until include/ has the types.
-// Gamebryo's base object (only its size matters here).
 // Gamebryo's binary stream (layout after CommonLibF4 NiBinaryStream.h).
 class NiBinaryStream
 {

@@ -748,7 +748,6 @@ class bhkNPCollisionObject;
 class NiCloningProcess;
 class NiStream;
 
-// Gamebryo's base object: its virtual slots 00-1F after CommonLibF4 NiObject.h and NiRefObject.h.
 // Gamebryo's binary stream (layout after CommonLibF4 NiBinaryStream.h).
 class NiBinaryStream
 {
@@ -842,7 +841,6 @@ namespace f4m_141ba9ff0 {
 
 
 // Private stand-ins until include/ has the types.
-// src: RTTI (NiObject)
 // src: RTTI (NiExtraData); name after CommonLibF4 NiExtraData.h
 class NiExtraData : public NiObject
 {

@@ -36,7 +36,6 @@ public:
 
 #define NIOBJ_VSLOT(n) virtual void VirtualSlot##n();
 
-// NiObject: slots 2..39 (0x10..0x138) are not modelled by name here.
 class NiAVObject;
 class NiCollisionObject : public NiObject
 {

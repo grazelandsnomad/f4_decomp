@@ -347,7 +347,6 @@ public:
     bool IsSleepingorResting();
 };
 
-// src: RTTI (NiObject)
 // src: PC_PDB_2019 (NiAVObject, 0x120 bytes: only the local transform m_kLocal at 0x30 is read here)
 class NiAVObject : public NiObject
 {

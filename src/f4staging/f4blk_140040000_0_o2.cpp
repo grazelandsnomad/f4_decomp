@@ -373,7 +373,6 @@ BSContainer::ForEachResult FUN_1400401b0(const NiNode& arNode, const CollectLimb
 
 // @f4 0x1400402d0
 namespace f4m_1400402d0 {
-// A scene-graph object: only the identity used by the callback matters here.
 // One record of BSFadeNode::kGeomArray (0x20 bytes); the geometry pointer sits at 0x10.
 struct FlattenedGeometryData
 {

@@ -151,7 +151,6 @@ public:
     T* m_pObject;
 };
 
-// src: PDB 1.10.155 (the bases, virtual slot 1 DeleteThis, the size, 0x10, gaps named by their offset)
 // src: PDB 1.10.155 (base, virtual slot 1, the size, 0x28, gaps named by their offset)
 class NiObjectNET : public NiObject
 {

@@ -472,7 +472,6 @@ class bhkNPCollisionObject;
 class NiCloningProcess;
 class NiStream;
 
-// Gamebryo's base object: its virtual slots 00-1F after CommonLibF4 NiObject.h and NiRefObject.h.
 // Gamebryo's binary stream (layout after CommonLibF4 NiBinaryStream.h).
 class NiBinaryStream
 {
@@ -556,7 +555,6 @@ namespace f4m_141cd86d0 {
 
 class BSMultiBound;
 
-// src: RTTI (NiObject)
 // src: RTTI (NiNode; bases NiAVObject, NiObjectNET)
 class NiNode : public NiObject
 {
@@ -1128,7 +1126,6 @@ class NiStream;
 class NiObjectGroup;
 class NiControllerManager;
 
-// Gamebryo's base object: its virtual slots 00-27 after CommonLibF4 NiObject.h and NiRefObject.h.
 class BSMultiBound;
 
 // src: CommonLibF4 NiBound.h
@@ -1204,7 +1201,6 @@ class NiStream;
 class NiObjectGroup;
 class NiControllerManager;
 
-// Gamebryo's base object: its virtual slots 00-27 after CommonLibF4 NiObject.h and NiRefObject.h.
 class BSMultiBound;
 
 // src: CommonLibF4 NiBound.h

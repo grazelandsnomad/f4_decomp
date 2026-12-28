@@ -501,8 +501,6 @@ class NiRTTI;
 class NiSwitchNode;
 class BSFadeNode;
 
-// Slot names follow which classes override them in the vtables
-// (NiNode: IsNode, NiSwitchNode: IsSwitchNode, BSFadeNode: IsFadeNode at 0x30).
 class NiObjectNET : public NiObject
 {
 public:

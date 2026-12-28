@@ -82,7 +82,6 @@ public:
 
 class NiTimeController;
 
-// src: PDB 1.10.155 (class, the destructor, the virtual slot at 0x10, the size, 0x10)
 // src: PDB 1.10.155 (class, members at their offsets, the size, 0x28)
 class NiObjectNET : public NiObject
 {

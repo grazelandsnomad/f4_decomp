@@ -103,7 +103,6 @@ public:
     T* m_pObject;
 };
 
-// src: PDB 1.10.155 (class NiObject, the base class)
 // src: PDB 1.10.155 (class NiObjectNET: the name and the size)
 class NiObjectNET : public NiObject
 {

@@ -136,7 +136,6 @@ public:
     float m_fTime;
 };
 
-// src: PDB 1.10.155 (base, the destructor, the constructors, the copy assignment, virtual slots 2 to 39 (overload groups in descending slot order), static members, the size, 0x10)
 // src: PDB 1.10.155 (base, the destructor, the constructor, virtual slots 40 to 59 (overload groups in descending slot order), parameter names, static members, the size, 0x18, gaps named by their offset)
 class NiInterpolator : public NiObject
 {

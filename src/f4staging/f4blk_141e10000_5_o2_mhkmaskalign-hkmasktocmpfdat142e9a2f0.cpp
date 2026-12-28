@@ -113,7 +113,6 @@ enum CHARACTER_FLAGS
     CC_SWIM_AT_WATER_SURFACE = -2147483647 - 1
 };
 
-// src: PDB 1.10.155 (base, the destructor, the constructors, the copy assignment, virtual slots 2 to 39 (overload groups in descending slot order), static members, the size, 0x10)
 // src: PDB 1.10.155 (base, the destructor, the constructors, virtual slots 40 to 43 (overload groups in descending slot order), parameter names, static members, the size, 0x18, gaps named by their offset)
 class NiCollisionObject : public NiObject
 {

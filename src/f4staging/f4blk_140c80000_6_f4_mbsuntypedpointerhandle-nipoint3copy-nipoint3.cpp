@@ -325,7 +325,6 @@ public:
     unsigned char unknown00c[0x8c];
 };
 
-// src: PDB 1.10.155 (base, the destructor, virtual slots 2 to 39 (overload groups in descending slot order), static member, the size, 0x10)
 // src: PDB 1.10.155 (base, the destructor, virtual slots 40 to 57, parameter names, static members, the size, 0x30, gaps named by their offset)
 class BSTempEffect : public NiObject
 {

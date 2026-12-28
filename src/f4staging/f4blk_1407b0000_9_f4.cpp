@@ -7,7 +7,6 @@
 // @f4 0x1407b9e30
 namespace f4m_1407b9e30 {
 // src: PDB 1.10.155 (base)
-// src: PDB 1.10.155 (base)
 class NiTexture : public NiObject
 {
 };
@@ -150,7 +149,6 @@ NiTexture* BGSTerrainChunk::QNoiseTexture()
 
 // @f4 0x1407b9ef0
 namespace f4m_1407b9ef0 {
-// src: PDB 1.10.155 (base)
 // src: PDB 1.10.155 (base)
 class NiTexture : public NiObject
 {

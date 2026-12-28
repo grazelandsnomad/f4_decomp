@@ -408,7 +408,6 @@ namespace f4m_14072e620 {
 
 // Private stand-ins until include/ has the types.
 
-// src: RTTI (NiObject)
 // src: RTTI (BSTempEffect); the fields are named in our own words
 class BSTempEffect : public NiObject
 {

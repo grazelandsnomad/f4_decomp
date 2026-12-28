@@ -191,7 +191,6 @@ public:
     };
 };
 
-// src: PDB 1.10.155 (virtual slots 0 and 2 to 6, the overload pair in descending slot order, the size, 0x10)
 // src: PDB 1.10.155 (base, virtual slots 0 and 2 to 6, members at their offsets, the size, 0x28)
 class NiObjectNET : public NiObject
 {

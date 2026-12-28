@@ -330,8 +330,6 @@ class NiStream;
 class NiCloningProcess;
 class TESObjectCELL;
 
-// The scene-graph object base. Slots the shared map names carry their names; the rest are unresolved placeholders that
-// only keep the vftable order (40 slots, counted from the game's NiObject vftable 0x142e142c8).
 // A temporary effect placed in a cell. Its new slots in the order of the game's vftable 0x142cfcf68 (Update, SaveGame and
 // LoadGame are named there; the others are the community names for that order). Only the members used here.
 class BSTempEffect : public NiObject

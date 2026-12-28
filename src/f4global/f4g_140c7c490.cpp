@@ -313,7 +313,6 @@ public:
     BSPointerHandle& operator=(unsigned int aiBits) { iBits = aiBits; return *this; }
 };
 
-// src: PDB 1.10.155 (base, virtual slots 2 to 39 (overload groups in descending slot order))
 // src: PDB 1.10.155 (base, virtual slots 40 to 57, members, the size 0x30)
 class BSTempEffect : public NiObject
 {

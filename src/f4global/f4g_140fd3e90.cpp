@@ -905,7 +905,6 @@ class NiRTTI;
 class bhkWorld;
 class hknpBSWorld;
 
-// src: PDB 1.10.155 (class, base public NiRefObject, virtual slots 2 to 4 (the IsNode pair in descending slot order), the size, 0x10)
 class NiExtraDataContainer;
 class NiTimeController;
 

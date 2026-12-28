@@ -22,7 +22,6 @@ namespace f4m_140c757c0 {
 // src: RTTI (NiAVObject)
 class NiAVObject;
 
-// src: RTTI (NiObject)
 // src: RTTI (ReferenceEffect; base BSTempEffect)
 class ReferenceEffect : public NiObject
 {
@@ -58,7 +57,6 @@ namespace f4m_140c757e0 {
 // src: RTTI (NiAVObject)
 class NiAVObject;
 
-// src: RTTI (NiObject)
 // src: RTTI (ReferenceEffect; base BSTempEffect)
 class ReferenceEffect : public NiObject
 {
